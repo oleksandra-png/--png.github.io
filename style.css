@@ -1,0 +1,161 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #0e0b0b;
+}
+header {
+  background-color: #4a0404; 
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  color: rgb(193, 65, 65);
+  font-weight: 700;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+header nav a {
+  background-color: #433d3d; 
+  color: #e0d4d4;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-left: 10px;
+  font-weight: 600;
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+header nav a:hover {
+  background-color: #ffffff;
+  color: #c70202;
+  transform: scale(1.05);
+}
+
+section {
+  background-color: #3e1212; 
+
+  max-width: 1100px;
+  margin: 60px auto; 
+  padding: 10px;
+  border-radius: 10px; 
+  box-sizing: border-box;
+  text-align: left;
+}
+
+h1, h2, h3, h4 {
+    font-size: 24px;
+    font-weight: 700;
+    
+ color: #aa0707;}
+
+p{
+color: #d3cfcf;
+font-size: 16px;
+
+}
+
+section img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+.portfolio-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  justify-content: center; 
+}
+
+.portfolio-item {
+  background-color: #1f1c1c; 
+  border-radius: 10px;
+  padding: 10px;
+  flex: 1 1 250px;
+  box-sizing: border-box;
+  text-align: left;
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  text-align: center;  
+  box-sizing: border-box;
+}
+
+.portfolio-item:hover {
+  background-color: #b11111;
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+#portfolio {
+  border-radius: 10px;
+  padding: 40px 50px; 
+  margin: 60px auto; 
+  box-sizing: border-box;
+}
+
+#portfolio h3 {
+  margin: 0 0 30px 0;
+  padding: 0;
+  font-weight: 700;
+}
+
+#about-me {
+  display: flex; 
+  align-items: flex-start;
+  justify-content: space-between; 
+  background-color: #1d1c1c; 
+  box-sizing: border-box;
+  gap: 20px; 
+  padding: 30px 40px 30px;
+}
+
+#about-me h1 {
+  margin: 0; 
+  padding: 0;
+}
+
+
+.hobby > div {
+  align-items: flex-start;
+  justify-content: space-between;
+  border-radius: 10px;
+  box-sizing: border-box;
+  gap: 50px;
+margin: 0 40px 20px ;
+}
+ .hobby > div .photo-a {
+  display: flex; 
+  gap: 10px; }
+
+  .contact {
+padding: 20px 40px; 
+  max-width: 1100px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.contact h4 {
+  margin: 10px 0 15px 0;
+  font-weight: 700;}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #a12b2b;
+  font-weight: 600;
+}
+.contact a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.contact a:hover {
+color: #e80202;
+ transition: color 0.3s
+}
